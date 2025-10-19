@@ -1,0 +1,8 @@
+numpy
+pillow
+opencv-python
+Flask
+Flask-CORS
+python-dotenv
+Werkzeug
+requests

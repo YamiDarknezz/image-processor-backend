@@ -1,0 +1,1 @@
+# Módulos de filtros organizados por categoría
